@@ -17,6 +17,7 @@ import {
   FaInstagram,
   FaLinkedin,
 } from "react-icons/fa";
+import './profile.scss'
 
 const Footer = () => {
   return (
@@ -57,23 +58,26 @@ const Footer = () => {
         </Container>
       </Navbar>
       <Container fluid className="px-0">
-        <Col md={3} classNam="sidebar">
-          <div className="pt-5 d-flex flex-column text-center bg-dark h-100">
-            <Link className="text-white text-decoration-none" to="/dashboard">
+        <Col md={3} className="sidebar">
+          <div className="pt-5 ps-4 d-flex flex-column text-start bg-dark h-100">
+            <Link className=" text-decoration-none" to="/dashboard">
               <FaHome />
               &nbsp; Dashboard
             </Link>
             <Link
-              className="my-4 text-white text-decoration-none"
+              className="text-decoration-none"
               to="/profile"
             >
               <FaUser />
               &nbsp; Profile
             </Link>
-            <Link className="text-white text-decoration-none" to="/addreview">
+            <Link className=" text-decoration-none" to="/addreview">
               <FaStar />
               &nbsp; Reviews
             </Link>
+            <Link className=" text-decoration-none" to="/listing">
+                 <FaStar/>&nbsp; Add Listing
+              </Link>
           </div>
         </Col>
         <Col md={9}>
